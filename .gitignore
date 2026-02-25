@@ -1,0 +1,56 @@
+# ── Dependencies ─────────────────────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ── Build outputs ─────────────────────────────────────────────────────────────
+dist/
+build/
+.next/
+out/
+
+# ── Environment / secrets ─────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Test / coverage ───────────────────────────────────────────────────────────
+coverage/
+
+# ── OS artifacts ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── SSL certs (never commit) ──────────────────────────────────────────────────
+nginx/ssl/
+
+# ── Flutter ───────────────────────────────────────────────────────────────────
+apps/mobile/.dart_tool/
+apps/mobile/.flutter-plugins
+apps/mobile/.flutter-plugins-dependencies
+apps/mobile/.packages
+apps/mobile/build/
+apps/mobile/.idea/
+apps/mobile/*.iml
+apps/mobile/android/.gradle/
+apps/mobile/android/local.properties
+apps/mobile/android/key.properties
+apps/mobile/upload-keystore.jks
+apps/mobile/ios/Pods/
+apps/mobile/ios/.symlinks/
+apps/mobile/ios/Flutter/flutter_export_environment.sh
+apps/mobile/ios/Flutter/Generated.xcconfig
+apps/mobile/ios/Runner.xcworkspace/xcshareddata/
+
+# ── Next.js ───────────────────────────────────────────────────────────────────
+apps/admin-web/.next/
+apps/admin-web/out/
+
+# ── NestJS ────────────────────────────────────────────────────────────────────
+apps/api/dist/
